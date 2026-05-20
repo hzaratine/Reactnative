@@ -1,0 +1,13 @@
+mongodb+srv://pessoa:12345@cluster0.zfdlmor.mongodb.net/tarefas?retryWrites=true&w=majority
+
+https://potential-space-winner-7v5jpx67gq9qfr69q-3000.app.github.dev/tarefas
+
+
+
+npm install -g @expo/ngrok
+
+npx expo start --tunnel
+
+npx expo start
+
+http://localhost:8081
